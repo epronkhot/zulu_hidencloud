@@ -1,0 +1,6 @@
+flask
+gunicorn
+tweepy
+pytz
+requests
+geopy
